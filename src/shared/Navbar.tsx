@@ -14,7 +14,7 @@ export function Navbar() {
   const projectsMenuOpen = Boolean(projectsAnchorEl)
   const mobileMenuOpen = Boolean(mobileAnchorEl)
 
-  const handleOpenProjects = (event: MouseEvent<HTMLButtonElement>) => {
+  const handleOpenProjects = (event: MouseEvent<HTMLElement>) => {
     setProjectsAnchorEl(event.currentTarget)
   }
 
