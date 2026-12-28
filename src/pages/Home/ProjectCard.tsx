@@ -1,6 +1,6 @@
 import { Box, Button, Grid, Typography } from '@mui/material'
 import { Link as RouterLink } from 'react-router-dom'
-import type { Project } from '../data/projects'
+import type { Project } from '../../data/projects'
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
