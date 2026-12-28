@@ -1,7 +1,7 @@
 import { Paper, Box, Button, Container, Stack, Typography } from '@mui/material'
 import { Link as RouterLink, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { projects } from '../data/projects'
-import type { PortfolioContent } from '../data/projects.ts'
+import type { PortfolioComponent } from '../data/projects.ts'
 import ArrowBackIosNewIcon from '@mui/icons-material/ArrowBackIosNew'
 
 export function ProjectPage() {
@@ -79,7 +79,7 @@ export function ProjectPage() {
       </Box>
 
       <Stack spacing={{ xs: 2, sm: 4 }}>
-        {project.content.map((cmp: PortfolioContent, idx) => (
+        {project.content.map((cmp: PortfolioComponent, idx) => (
           <Box
             key={idx}
             sx={{
