@@ -88,7 +88,7 @@ export function ProjectPage() {
               justifyContent: 'space-between',
             }}
           >
-            {cmp.text !== null && (
+            {cmp.text !== null && cmp.text !== undefined && (
               <Typography
                 variant="body1"
                 sx={
@@ -100,7 +100,7 @@ export function ProjectPage() {
                 {cmp.text}
               </Typography>
             )}
-            {cmp.image !== null && (
+            {cmp.image !== null && cmp.image !== undefined && (
               <Box
                 component="img"
                 src={cmp.image}
