@@ -27,7 +27,7 @@ export function ProjectCard({ project }: { project: Project }) {
             sx={{ 
               mt: 0,
               lineHeight: 1.1,
-              fontWeight: 700,
+              fontWeight: 500,
               fontSize: {
                 xs: '1.30rem',
                 sm: '2.05rem'
@@ -43,6 +43,7 @@ export function ProjectCard({ project }: { project: Project }) {
               xs: '0.85rem',
               sm: '1.05rem'
             },
+            textAlign: 'justify',
             mb: '15px'
           }}>
             {project.description}

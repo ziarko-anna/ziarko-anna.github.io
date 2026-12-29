@@ -146,7 +146,7 @@ export function HomePage() {
           </Typography>
           <Typography
             variant="body1"
-            sx={{ color: 'text.secondary', mb: 4, lineHeight: 1.7, fontSize: {xs: '0.8rem', md: '1.2rem'}}}
+            sx={{ color: 'text.secondary', mb: 4, lineHeight: 1.7, fontSize: {xs: '0.8rem', md: '1.2rem'}, textAlign: 'justify' }}
           >
             {textFields.aboutMe}
           </Typography>

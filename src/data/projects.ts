@@ -33,7 +33,7 @@ export const projects: Project[] = [
     content: [
       new PortfolioComponent('hello', undefined, true),
       new PortfolioComponent('this is my project', 'images/cover.png'),
-      new PortfolioComponent('I really like my project'),
+      new PortfolioComponent('I really like my project! I really like my project! I really like my project! I really like my project! I really like my project! I really like my project! I really like my project! I really like my project! I really like my project! '),
       new PortfolioComponent(undefined, 'images/cover.png')
     ],
     hideCover: true,

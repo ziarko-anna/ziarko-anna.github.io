@@ -93,11 +93,12 @@ export function ProjectPage() {
             {cmp.text !== null && cmp.text !== undefined && (
               <Typography
                 variant="body1"
-                sx={
-                  cmp.header
+                sx={{
+                  ...(cmp.header
                     ? { color: 'text.primary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.8rem', sm: '3.0rem' }, fontWeight: 700 }
-                    : { color: 'text.secondary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.0rem', sm: '1.4rem' }, fontWeight: 400 }
-                }
+                    : { color: 'text.secondary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.0rem', sm: '1.4rem' }, fontWeight: 400 }),
+                  ...{ textAlign: 'justify' }
+                }}
               >
                 {cmp.text}
               </Typography>
