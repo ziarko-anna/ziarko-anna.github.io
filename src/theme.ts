@@ -12,7 +12,7 @@ export const theme = createTheme({
       contrastText: '#FFFFFF',
     },
     text: {
-      primary: '#2E2E2E',
+      primary: '#595959',
       secondary: '#969696',
     },
     divider: '#EAEAEA',

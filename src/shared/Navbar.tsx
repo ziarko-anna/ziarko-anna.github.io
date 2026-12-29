@@ -39,12 +39,14 @@ export function Navbar() {
     document.getElementById('aboutme')?.scrollIntoView({ behavior: 'smooth' })
   }
 
-  console.log(projects)
-
   return (
     <Box
       component="nav"
       sx={{
+        position: { xs: 'sticky', md: 'static' },
+        top: { xs: 0, md: 'auto' },
+        zIndex: (theme) => theme.zIndex.appBar,
+        bgcolor: 'background.paper',
         width: '100%',
         height: '80px',
         borderBottom: '1px solid',

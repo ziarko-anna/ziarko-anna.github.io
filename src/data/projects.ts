@@ -47,7 +47,7 @@ export const projects: Project[] = [
     content: [
       new PortfolioComponent('hello', undefined, true),
       new PortfolioComponent('this is my project', 'images/cover.png'),
-      new PortfolioComponent('images/cover.png')
+      new PortfolioComponent(undefined, 'images/cover.png')
     ]
   },
   {
@@ -58,7 +58,7 @@ export const projects: Project[] = [
     content: [
       new PortfolioComponent('hello', undefined, true),
       new PortfolioComponent('this is my project', 'images/cover.png'),
-      new PortfolioComponent('images/cover.png')
+      new PortfolioComponent(undefined, 'images/cover.png')
     ]
   },
 ]

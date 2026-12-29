@@ -49,7 +49,7 @@ export function ProjectPage() {
             sx={{
               mb: 1,
               maxWidth: 720,
-              fontWeight: 500,
+              fontWeight: 700,
               fontSize: { xs: '2.25rem', sm: '4.0rem', md: '5.0rem' },
               lineHeight: 1.12,
               color: 'text.primary',
@@ -84,8 +84,10 @@ export function ProjectPage() {
             key={idx}
             sx={{
               display: 'flex',
-              flexDirection: { xs: 'column', sm: 'row' },
-              justifyContent: 'space-between',
+              flexDirection: { xs: 'column-reverse', sm: 'row' },
+              alignItems: { xs: 'center', sm: 'stretch' },
+              justifyContent: { xs: 'center', sm: 'space-between' },
+              textAlign: { xs: 'center', sm: 'left' },
             }}
           >
             {cmp.text !== null && cmp.text !== undefined && (
@@ -93,8 +95,8 @@ export function ProjectPage() {
                 variant="body1"
                 sx={
                   cmp.header
-                    ? { color: 'text.primary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.3rem', md: '2.0rem' } }
-                    : { color: 'text.secondary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.0rem', md: '1.4rem' } }
+                    ? { color: 'text.primary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.8rem', sm: '3.0rem' }, fontWeight: 700 }
+                    : { color: 'text.secondary', mb: 4, lineHeight: 1.7, fontSize: { xs: '1.0rem', sm: '1.4rem' }, fontWeight: 400 }
                 }
               >
                 {cmp.text}
@@ -106,7 +108,13 @@ export function ProjectPage() {
                 src={cmp.image}
                 alt="project image"
                 loading="lazy"
-                sx={{ width: cmp.text !== null ? '50%' : '100%', height: 'auto', display: 'block', bgcolor: '#F5F5F5' }}
+                sx={{
+                  width: { xs: cmp.text !== null && cmp.text !== undefined ? '85%' : '100%', sm: cmp.text !== null ? '50%' : '100%' },
+                  mx: { xs: 'auto', sm: 0 },
+                  height: 'auto',
+                  display: 'block',
+                  bgcolor: '#F5F5F5',
+                }}
               />
             )}
           </Box>
