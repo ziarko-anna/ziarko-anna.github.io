@@ -51,12 +51,17 @@ export function ProjectCard({ project }: { project: Project }) {
           <Button
             component={RouterLink}
             to={`/project/${project.slug}`}
-            variant="contained"
+            variant="outlined"
             sx={{
               borderRadius: '10px',
               px: '20px',
               py: '10px',
               mt: '15px',
+              border: 'solid 2px',
+              transition: 'all 100ms ease',
+              '&:hover': {
+                transform: 'scale(1.05)'
+              },
             }}
           >
             View project

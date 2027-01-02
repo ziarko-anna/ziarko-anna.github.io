@@ -101,7 +101,11 @@ export function HomePage() {
             px: '20px',
             py: '10px',
             mt: '5px',
-            fontSize: {xs: '0.9rem', sm: '1rem'}
+            fontSize: {xs: '0.9rem', sm: '1rem'},
+            transition: 'all 100ms ease',
+            '&:hover': {
+              transform: 'scale(1.05)'
+            },
           }}
         >
           View Projects
